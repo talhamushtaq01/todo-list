@@ -1,0 +1,19 @@
+{
+  "overview": "A clean and functional todo list app where you can add, complete, and delete tasks. Todos are saved to the backend so they persist across browser sessions.",
+  "features": [
+    "Add new todos with a text input and submit button",
+    "Mark todos as complete or incomplete with a checkbox",
+    "Delete todos with a delete button",
+    "Todos persist across browser sessions",
+    "Empty state message when no todos exist",
+    "Responsive design for mobile and desktop"
+  ],
+  "category": "productivity",
+  "tags": [
+    "todo",
+    "task-manager",
+    "productivity",
+    "lists"
+  ],
+  "last_updated": "2026-04-21T20:46:33.079Z"
+}
